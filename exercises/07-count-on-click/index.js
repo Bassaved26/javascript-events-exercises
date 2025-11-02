@@ -17,4 +17,9 @@ window.increaseCounter = function increaseCounter()
 }
 
 // Your code here
-
+window.dicreaseCounter = function dicreaseCounter()
+{
+	counter--;
+	if(counter < 0) counter = 0
+	document.getElementById('screen').innerHTML = "The counter value is "+counter;
+}
